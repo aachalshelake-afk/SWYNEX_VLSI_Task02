@@ -1,0 +1,4 @@
+test_id	test_case	expected	observed	pass_fail	evidence
+T01	Normal input	1	1	PASS	Simulation log at 80ns shows observed_output = 1 matching practice-data.csv T08 (rst=0, en=1, a=1, b=1).
+T02	Missing or empty input	x	x	PASS	Simulation log at 110ns propagates unknown state x without silently replacing missing value (rst=0, en=1, a=1, b=x).
+T03	Constraint violation	0	0	PASS	Simulation log at 120ns confirms active-high reset overrides enable, forcing output to 0 (rst=1, en=1, a=1, b=1).
